@@ -7,6 +7,7 @@
 * LOMBAERT Louis
 * MEUNIER Arnaud
 * MOMIN Maxime
+* MOYEN Firmin
 * QUADU Marina
 * RIQUET Tommy
 * ROELAND Quentin
