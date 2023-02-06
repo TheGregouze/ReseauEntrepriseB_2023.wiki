@@ -5,7 +5,7 @@
 <h1 align="center">Reseau d' entreprise.</h1>
 
 <p align="center">
-  Groupe B : listes d eleves a venir
+  Groupe B : Botty Sebastien, Deceuninck Thomas, Doneux Alexandre, Keurvels Kevin, Kouetcheu Kakmeni Brice Ronald, Leclercq Mathieu, Lombaert Louis, Meunier Arnaud, Momin Maxime, Moyen Firmin, Quadu Marina, Riquet Tommy, Roeland Quentin, Vanderhulst Pauline, Delannoit Gregoire.
 </p>
 <p align="center">
   Professeur : Marie-Noël VROMAN.
